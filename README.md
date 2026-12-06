@@ -16,7 +16,7 @@ I'm **Ravan Shahveranli**, a fourth-year Information Security student at Azerbai
 
 My home is the defender's side: SIEM, alerts, logs, and systems that are hard to break. I got hands-on SOC and deployment experience through training and internship work at **Millisec LLC**, and I run a Linux homelab where I practice what I learn.
 
-I'm looking for a **security internship / junior SOC role**, and I'm preparing for a **master's degree in Europe**.
+I'm looking for my next step: a **junior SOC / security role**, and I'm preparing for a **master's degree in Europe**.
 
 ## Certifications
 
@@ -53,7 +53,8 @@ privacy        hardened browser profile, VPN, isolated Flatpak environments
 ## What I'm working toward
 
 - [x] IBM Cybersecurity Analyst, CNSP
-- [ ] First SOC / security internship
+- [x] SOC / security internship at Millisec LLC
+- [ ] Next step: junior SOC analyst role
 - [ ] Master's degree in Information Security in Europe
 - [ ] Build an Azerbaijan-national Debian-based Linux distro (idea stage, inspired by Pardus)
 
